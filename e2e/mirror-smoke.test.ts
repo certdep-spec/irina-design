@@ -219,7 +219,7 @@ test.describe("Mirror smoke tests", () => {
         const response = responses[j];
         expect(response.status(), path).toBe(200);
         const html = await response.text();
-        expect(html, path).toMatch(/<h1[\\s>]/i);
+        expect(html, path).toMatch(/<h1[\s>]/i);
         expect(html, path).toContain(`<link data-rh="true" rel="canonical"`);
         expect(html, path).not.toContain("Щось пішло не так");
       }
